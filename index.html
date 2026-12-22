@@ -100,7 +100,7 @@ excerpt: Discover SysON, an open-source, web-based SysML v2 modeling tool for MB
     </div>
 </section>
 
-<section id="features" class="anchor-offset bg_lightest_grey text-center">
+<section id="features" class="anchor-offset text-center">
     <div class="container">
         {% include block_heading.html
             title="Features"
@@ -145,6 +145,24 @@ excerpt: Discover SysON, an open-source, web-based SysML v2 modeling tool for MB
                 icon_color="txt_indigo"
                 title="Capella Interoperability"
                 desc="SysON aims at facilitating systems engineers to seamlessly work with both SysML v2 and <a href='https://mbse-capella.org/'>Capella</a>. Exchange of architecture models with Capella will be natively supported in SysON."
+            %}
+        </div>
+    </div>
+</section>
+
+<section id="status" class="anchor-offset bg_lightest_grey  text-center">
+    <div class="container">
+        {% include block_heading.html
+            title="Development Status"
+        %}
+        <div class="row text-left">
+            {% include block_cols_text.html
+                col="6"
+                desc="<p>SysON is under active development and evolving rapidly.</p><p>Our team follows an agile <strong>8-week release cycle</strong>, ensuring steady progress and frequent feature updates and bug fixes.</p><p>As some capabilities are still maturing, features and the user experience may change between releases.</p><p><strong>We are fully committed to making SysON a best-in-class SysML v2 tool.</strong></p>"
+            %}
+            {% include block_cols_text.html
+                col="6"
+                desc="Don’t miss any project updates:<ul><li><a href='https://doc.mbse-syson.org/syson/main/user-manual/release-notes/release-notes.html'>Releases Notes</a>: details about the latest versions.</li><li><a href='#community'>Community</a>: news and discussions.</li><li><a href='#resources'>Resources</a>: articles, videos, documentation.</li></ul>"
             %}
         </div>
     </div>
@@ -341,63 +359,6 @@ excerpt: Discover SysON, an open-source, web-based SysML v2 modeling tool for MB
         </div>
     </div>
 </section>
-
-<section id="roadmap" class="anchor-offset text-center bg_lightest_grey">
-    <div class="container">
-        {% include block_heading.html
-            title="Roadmap"
-            sub_title=""
-            desc="The project team works in an iterative mode to deliver a new version every 8 weeks.<br>The first release of SysON, version 2023.12, was launched in December 2023 by Obeo and CEA List.<br>The SysON roadmap takes into account user feedback and needs identified as part of an <a href='https://www.obeosoft.com/en/company/open-innovation/'>Open Innovation</a> approach.<br>For the next months, our main goals include:"
-        %}
-        <div class="row">
-            {% include block_cols.html
-                col="4"
-                icon_name="fa fa-university"
-                icon_color="txt_indigo"
-                title="Teaching & Experimentations"
-                desc="Achieving a first level of maturity for SysML V2 modeling with SysON, suitable for teaching, research, and industrial pilot project activities."
-            %}
-            {% include block_cols.html
-                col="4"
-                icon_name="fa fa-industry"
-                icon_color="txt_indigo"
-                title="Industrial Collaborations"
-                desc="Working with industrial partners to enable the large-scale adoption and deployment of SysON in demanding engineering environments."
-            %}
-            {% include block_cols.html
-                col="4"
-                icon_name="fas fa-tasks"
-                icon_color="txt_indigo"
-                title="SysML 2.0 Compliance"
-                desc="Complying with the OMG SysML V2 specification, including providing a REST API and ensuring interoperability with the textual format."
-            %}
-            <div class="col-md-12 col-xs-12 wow fadeInLeft" data-wow-duration="500ms" data-wow-delay="300ms">
-                <a href="https://doc.mbse-syson.org/syson/main/user-manual/release-notes/release-notes.html" class="btn btn-default span-right wow fadeInUp" data-wow-delay=".6s" target="_self">
-                    Read the Changelog
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="status" class="anchor-offset bg_magenta text-center">
-    <div class="container">
-        {% include block_heading.html
-            title="Development Status"
-        %}
-        <div class="row text-left">
-            {% include block_cols_text.html
-                col="6"
-                desc="<p>SysON is under active development and evolving rapidly.</p><p>Our team follows an agile <strong>8-week release cycle</strong>, ensuring steady progress and frequent feature updates and bug fixes.</p><p>As some capabilities are still maturing, features and the user experience may change between releases.</p><p><strong>We are fully committed to making SysON a best-in-class SysML v2 tool.</strong></p>"
-            %}
-            {% include block_cols_text.html
-                col="6"
-                desc="Don’t miss any project updates:<ul><li><a href='#roadmap'>Releases</a>: details about the latest versions.</li><li><a href='#community'>Community</a>: news and discussions.</li><li><a href='#resources'>Resources</a>: articles, videos, documentation.</li></ul>"
-            %}
-        </div>
-    </div>
-</section>
-
 
 <section id="community" class="anchor-offset text-center bg_indigo">
     <div class="container">
